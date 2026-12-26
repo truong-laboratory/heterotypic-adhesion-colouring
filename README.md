@@ -98,7 +98,7 @@ and whether the cells had their types from the start or were given them after th
 | `share70-d30` | three types, one with 70% of the cells, d 30 | 4 | 3d, 3e, 4b |
 <!-- end of table -->
 
-The diamonds of Figure 2 and Figure 3d show simulations at MCS 17,750, Figure 3e shows them as they run, and the other panels show
+Figure 3d shows simulations at MCS 17,750, Figure 3e shows them as they run, and the other panels show
 them at the end. Simulations marked "text only" are described in the Results and not plotted. Each simulation ended
 once its arrangement had stopped changing or when its time ran out, and `final_mcs` is the MCS it reached.
 
