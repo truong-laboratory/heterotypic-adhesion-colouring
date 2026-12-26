@@ -1,0 +1,7 @@
+<Simulation version="4.6.0">
+    <PythonScript Type="PythonScript">Simulation/colouring.py</PythonScript>
+    <Resource Type="Python">Simulation/model.py</Resource>
+    <Resource Type="Python">Simulation/colouringSteppables.py</Resource>
+    <Resource Type="Python">Simulation/settings.py</Resource>
+    <Resource Type="CSV">Simulation/simulations.csv</Resource>
+</Simulation>

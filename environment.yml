@@ -1,0 +1,7 @@
+name: colouring
+channels:
+  - conda-forge
+  - compucell3d
+dependencies:
+  - python=3.10
+  - compucell3d=4.6.0

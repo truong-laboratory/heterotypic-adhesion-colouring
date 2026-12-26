@@ -1,0 +1,5 @@
+# what the simulations and CompuCell3D Player write
+results/
+colouring_cc3d_*/
+__pycache__/
+_settings.sqlite
